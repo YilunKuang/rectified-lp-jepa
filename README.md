@@ -1,3 +1,5 @@
+
+
 # Rectified LpJEPA
 
 <p align="left">
@@ -89,7 +91,7 @@ python3 main_pretrain.py \
   ++method_kwargs.lp_norm_parameter=2.0 \
   ++method_kwargs.mean_shift_value=-1.0 \
   ++method_kwargs.invariance_loss_weight=25.0 \
-  ++method_kwarsg.rdm_reg_loss_weight=125.0 \
+  ++method_kwargs.rdm_reg_loss_weight=125.0 \
   ++optimizer.lr=0.165 \
   ++optimizer.lr=0.055 \
   ++wandb.entity=<ENTITY> \
@@ -128,4 +130,3 @@ Please cite our work if you find it helpful:
       url={https://arxiv.org/abs/2602.01456}, 
 }
 ```
-
